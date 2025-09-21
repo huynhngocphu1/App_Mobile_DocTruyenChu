@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "523014082974",
+    "project_id": "foodapp-a7796",
+    "storage_bucket": "foodapp-a7796.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523014082974:android:14b34a8f5307267543c68f",
+        "android_client_info": {
+          "package_name": "com.example.huynhngocphu_doan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlqcQfR0lTSYJF46izkrDq6qc-wjSyZgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523014082974:android:cae43745a78435da43c68f",
+        "android_client_info": {
+          "package_name": "com.example.main.Activity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlqcQfR0lTSYJF46izkrDq6qc-wjSyZgg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
